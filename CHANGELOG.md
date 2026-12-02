@@ -1,3 +1,10 @@
+## [0.7.133](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.132...v0.7.133) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#159](https://github.com/anitvam/conventionalcommit-semantic-releasing/issues/159)) ([d8d2d89](https://github.com/anitvam/conventionalcommit-semantic-releasing/commit/d8d2d89de9e242dd2ea8a5b58ba53ff9549eb084))
+
 ## [0.7.132](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.131...v0.7.132) (2026-11-19)
 
 
