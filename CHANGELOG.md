@@ -1,3 +1,10 @@
+## [0.7.135](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.134...v0.7.135) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @semantic-release/commit-analyzer to v14 ([#161](https://github.com/anitvam/conventionalcommit-semantic-releasing/issues/161)) ([a6d4ab5](https://github.com/anitvam/conventionalcommit-semantic-releasing/commit/a6d4ab5a549eef3619d969403738af8f10a1d28c))
+
 ## [0.7.134](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.133...v0.7.134) (2026-12-11)
 
 
