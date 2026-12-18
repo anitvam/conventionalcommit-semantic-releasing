@@ -1,3 +1,10 @@
+## [0.7.137](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.136...v0.7.137) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @semantic-release/github to v13 ([#163](https://github.com/anitvam/conventionalcommit-semantic-releasing/issues/163)) ([c1cd7d1](https://github.com/anitvam/conventionalcommit-semantic-releasing/commit/c1cd7d1f9577c3483ece9258ba6aac3e9ac7c097))
+
 ## [0.7.136](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.135...v0.7.136) (2026-12-17)
 
 
