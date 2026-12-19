@@ -1,3 +1,9 @@
+## [0.7.138](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.137...v0.7.138) (2026-12-19)
+
+### Bug Fixes
+
+* **deps:** update dependency @semantic-release/release-notes-generator to v15 ([#164](https://github.com/anitvam/conventionalcommit-semantic-releasing/issues/164)) ([14f6c93](https://github.com/anitvam/conventionalcommit-semantic-releasing/commit/14f6c93a5d75de4a4c4eb167a982bd6bf1d635ae))
+
 ## [0.7.137](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.136...v0.7.137) (2026-12-18)
 
 
