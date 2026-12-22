@@ -1,3 +1,9 @@
+## [0.7.140](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.139...v0.7.140) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update semantic-release monorepo ([#166](https://github.com/anitvam/conventionalcommit-semantic-releasing/issues/166)) ([4a3491b](https://github.com/anitvam/conventionalcommit-semantic-releasing/commit/4a3491b6024aeb4f43add8b563b4f0fe959452b2))
+
 ## [0.7.139](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.138...v0.7.139) (2026-12-19)
 
 ### Bug Fixes
