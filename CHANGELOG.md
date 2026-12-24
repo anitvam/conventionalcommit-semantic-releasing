@@ -1,3 +1,9 @@
+## [0.7.141](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.140...v0.7.141) (2026-12-24)
+
+### Bug Fixes
+
+* **deps:** update dependency conventional-changelog-conventionalcommits to v10.4.3 ([#167](https://github.com/anitvam/conventionalcommit-semantic-releasing/issues/167)) ([0ba9812](https://github.com/anitvam/conventionalcommit-semantic-releasing/commit/0ba9812640bb2387354245dd56f14629ef65be43))
+
 ## [0.7.140](https://github.com/anitvam/conventionalcommit-semantic-releasing/compare/v0.7.139...v0.7.140) (2026-12-22)
 
 ### Bug Fixes
